@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom IDs used for programmatic view creation in MainActivity -->
+    <item name="device_icon" type="id" />
+    <item name="device_name_text" type="id" />
+    <item name="device_mac_text" type="id" />
+    <item name="status_badge" type="id" />
+</resources>

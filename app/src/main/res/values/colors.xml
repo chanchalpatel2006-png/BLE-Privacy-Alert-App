@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- STANDARD MATERIAL THEME COLORS (Required by Android Theme) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+
+    <!-- Primary App Colors -->
+    <color name="app_blue">#42A5F5</color> <!-- Main action color (Start Scan) -->
+    <color name="app_red">#EF5350</color> <!-- Warning/Stop action color -->
+    <color name="app_green">#66BB6A</color> <!-- Security/Success status color -->
+
+    <!-- UI Backgrounds and Text -->
+    <color name="light_gray_background">#F5F5F5</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="gray">#757575</color>
+    <color name="darker_gray">#4A4A4A</color> <!-- ADDED: Missing color for secondary text -->
+
+    <!-- Status Colors referenced in Kotlin -->
+    <color name="blue_icon">@color/app_blue</color>
+    <color name="red_badge">@color/app_red</color>
+    <color name="teal_700">@color/app_green</color>
+</resources>
